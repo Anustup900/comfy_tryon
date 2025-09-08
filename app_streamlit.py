@@ -17,7 +17,7 @@ if selected_cat:
     for ind_folder in all_folders:
         garment_img = Image.open(f'{root_path}/{selected_cat}/{ind_folder}/garment_cropped_upscaled.jpg')
         # cropped_garment_img = Image.open(f'{root_path}/{selected_cat}/{ind_folder}/cropped_garment.jpg')
-        pin_ref_img = Image.open(f'{root_path}/{selected_cat}/{ind_folder}/garment_cropped_upscaled.jpg')
+        pin_ref_img = Image.open(f'{root_path}/{selected_cat}/{ind_folder}/reference_upscaled.jpg')
         # masked_pin_ref_img = Image.open(f'{root_path}/{selected_cat}/{ind_folder}/reference_altered.jpg')
         gen_img = Image.open(f'{root_path}/{selected_cat}/{ind_folder}/tryon_comfy.png')
         # wan_output = Image.open(f'{root_path}/{selected_cat}/{ind_folder}/wan_multi_ref.png')
@@ -27,7 +27,7 @@ if selected_cat:
         # st.markdown(f"**{ind_folder} - {meta['category']}**")
         st.markdown(f'**{ind_folder}**')
         # st.markdown(f"**Prompt: {meta['image_generation_prompt']}**")
-        cols = st.columns(6)
+        cols = st.columns(3)
         cols[0].write('garment image')
         cols[0].image(garment_img)
         cols[1].write('pin reference image')
